@@ -1,0 +1,32 @@
+{
+  "mappings": {
+    "net/ravenclaw/ravenclawspingequalizer/mixin/ClientConnectionMixin": {
+      "addFlowControlHandler": "Lnet/minecraft/class_2535;method_53859(Lio/netty/channel/ChannelPipeline;)V",
+      "channelActive": "Lnet/minecraft/class_2535;channelActive(Lio/netty/channel/ChannelHandlerContext;)V",
+      "disconnect(Lnet/minecraft/text/Text;)V": "Lnet/minecraft/class_2535;method_10747(Lnet/minecraft/class_2561;)V",
+      "send(Lnet/minecraft/network/packet/Packet;Lnet/minecraft/network/PacketCallbacks;Z)V": "Lnet/minecraft/class_2535;method_52906(Lnet/minecraft/class_2596;Lnet/minecraft/class_7648;Z)V",
+      "tick": "Lnet/minecraft/class_2535;method_10754()V",
+      "transitionInbound": "Lnet/minecraft/class_2535;method_56330(Lnet/minecraft/class_9127;Lnet/minecraft/class_2547;)V",
+      "transitionOutbound": "Lnet/minecraft/class_2535;method_56329(Lnet/minecraft/class_9127;)V"
+    },
+    "net/ravenclaw/ravenclawspingequalizer/mixin/ClientPlayNetworkHandlerMixin": {
+      "onGameJoin": "Lnet/minecraft/class_634;method_11120(Lnet/minecraft/class_2678;)V"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "net/ravenclaw/ravenclawspingequalizer/mixin/ClientConnectionMixin": {
+        "addFlowControlHandler": "Lnet/minecraft/class_2535;method_53859(Lio/netty/channel/ChannelPipeline;)V",
+        "channelActive": "Lnet/minecraft/class_2535;channelActive(Lio/netty/channel/ChannelHandlerContext;)V",
+        "disconnect(Lnet/minecraft/text/Text;)V": "Lnet/minecraft/class_2535;method_10747(Lnet/minecraft/class_2561;)V",
+        "send(Lnet/minecraft/network/packet/Packet;Lnet/minecraft/network/PacketCallbacks;Z)V": "Lnet/minecraft/class_2535;method_52906(Lnet/minecraft/class_2596;Lnet/minecraft/class_7648;Z)V",
+        "tick": "Lnet/minecraft/class_2535;method_10754()V",
+        "transitionInbound": "Lnet/minecraft/class_2535;method_56330(Lnet/minecraft/class_9127;Lnet/minecraft/class_2547;)V",
+        "transitionOutbound": "Lnet/minecraft/class_2535;method_56329(Lnet/minecraft/class_9127;)V"
+      },
+      "net/ravenclaw/ravenclawspingequalizer/mixin/ClientPlayNetworkHandlerMixin": {
+        "onGameJoin": "Lnet/minecraft/class_634;method_11120(Lnet/minecraft/class_2678;)V"
+      }
+    }
+  }
+}
