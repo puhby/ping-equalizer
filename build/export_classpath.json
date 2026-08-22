@@ -1,0 +1,14 @@
+{
+  "projectPath": ":",
+  "classpaths": {
+    "test": [
+      "C:\\Users\\puhby\\Desktop\\ping-equalizer-1.21.x\\build\\classes\\java\\test",
+      "C:\\Users\\puhby\\Desktop\\ping-equalizer-1.21.x\\build\\resources\\test"
+    ],
+    "main": [
+      "C:\\Users\\puhby\\Desktop\\ping-equalizer-1.21.x\\build\\classes\\java\\main",
+      "C:\\Users\\puhby\\Desktop\\ping-equalizer-1.21.x\\build\\resources\\main",
+      "C:\\Users\\puhby\\Desktop\\ping-equalizer-1.21.x\\build\\devlibs\\ravenclawspingequalizer-1.5+1.21-dev.jar"
+    ]
+  }
+}
