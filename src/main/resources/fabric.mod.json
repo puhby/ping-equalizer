@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "ravenclawspingequalizer",
+  "version": "${version}",
+  "name": "RavenclawsPingEqualizer",
+  "description": "",
+  "authors": ["Ravenclaw"],
+  "contact": {"Discord": "ravineclaw"},
+  "license": "MIT",
+  "icon": "assets/ravenclawspingequalizer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.ravenclaw.ravenclawspingequalizer.client.RavenclawsPingEqualizerClient"
+    ]
+  },
+  "mixins": [
+    "ravenclawspingequalizer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric": "*",
+    "minecraft": ">=1.21 <1.22"
+  }
+}
