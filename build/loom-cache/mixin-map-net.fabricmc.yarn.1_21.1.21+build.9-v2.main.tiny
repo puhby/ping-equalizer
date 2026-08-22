@@ -1,0 +1,4 @@
+v1	named	intermediary
+FIELD	net/ravenclaw/ravenclawspingequalizer/mixin/ClientConnectionMixin	Lio/netty/channel/Channel;	channel	field_11651
+FIELD	net/ravenclaw/ravenclawspingequalizer/mixin/ClientConnectionMixin	Lnet/minecraft/network/NetworkSide;	side	field_11643
+METHOD	net/ravenclaw/ravenclawspingequalizer/mixin/ClientPlayNetworkHandlerMixin	()Lnet/minecraft/network/ClientConnection;	getConnection	method_48296
